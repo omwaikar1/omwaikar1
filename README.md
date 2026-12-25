@@ -23,7 +23,7 @@ I'm looking for **Software Engineering and AI/ML** internships and 2027 full-tim
 - **[LLM Stance Tracker](https://github.com/omwaikar1/llm-stance-tracker)**: how Bluesky, 4chan and YouTube talk about OpenAI and Anthropic (392,977 LLM-labeled posts, team of 3). I built the Bluesky collector, labeling pipeline, dashboard and platform comparison.
 - **[Face Restoration vs. Recognition](https://github.com/omwaikar1/face-restoration-vs-recognition)**: solo study finding that AI face restorers (GFPGAN, CodeFormer) never improved true-accept rate over plain ArcFace; at 32× downscale it fell from 72.7% to 35.9% or lower
 - **[Smart Image Pipeline](https://github.com/omwaikar1/smart-image-pipeline)**: serverless image processing on Google Cloud, team of 3. I built the processing function, its status tracking and input limits, and redesigned the web UI.
-- **[WaitWatch](https://github.com/omwaikar1/waitwatch)**: crowdsourced dining-hall wait times; Flutter + FastAPI, PostgreSQL, Redis on AWS EC2
+- **[WaitWatch](https://github.com/omwaikar1/waitwatch)**: crowdsourced dining-hall wait times; Flutter + FastAPI, PostgreSQL, Redis on AWS EC2. Live averages for 4 dining halls from the last 45 minutes of reports, rate-limited per device, with 31 backend and 17 Flutter tests.
 - **[AWS Budget Monitor](https://github.com/omwaikar1/aws-budget-monitor)**: serverless Lambda cost alerts to Slack with DynamoDB dedup
 - **[Networked Shell](https://github.com/omwaikar1/networked-shell)**: multi-client shell server in C with POSIX threads
 - **[XBNBlock study](https://github.com/omwaikar1/xbnblock-normalization-study)**: reproducing batch-free normalization in ResNets
